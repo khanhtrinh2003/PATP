@@ -1,0 +1,8 @@
+variable,ref_modality,ref_exposure
+PowerGroup,e-f,100325.972974025
+BrandGroup,French,134308.90377198893
+RegionGroup,Centre,102625.17338573246
+Gas,Regular,118473.50902163333
+DriverAgeClass,31-45,81871.90674301969
+CarAgeClass,>=12,63649.94389699829
+DensityClass,<=100,82865.31798562765

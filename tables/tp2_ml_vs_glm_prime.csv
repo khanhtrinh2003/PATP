@@ -1,0 +1,3 @@
+approach,prime_pure_annual_EUR,note
+GLM NegBin × Gamma (retenu),155.58,"Interpretable, #params=53, auditable ACPR"
+PoissonGBM × GammaGBM,152.62,"Non-parametric, captures interactions, black-box"

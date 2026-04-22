@@ -1,0 +1,10 @@
+indicator,value_EUR_or_pct,source
+Prime pure attritionnelle+CAT (moyenne annuelle),155.58,"Modèle NegBin × Gamma, 82,541 polices test"
+  dont composante attritionnelle,108.96,Composante fréquence × sévérité
+  dont surprime CAT,46.62,Quantile 99.5% sur sinistralité globale
+Prime TTC estimée (35% chargements),210.03,Hypothèse chargements 35% (gestion+sécurité+commercial+taxes)
+Benchmark marché - prime pure RC 2024 (implied),251.85,France Assureurs 2024 / 1.35
+Benchmark marché - prime TTC RC 2024,340,"France Assureurs, L'Argus de l'Assurance 2024"
+Écart vs marché TTC RC 2024,-38.2%,Ecart relatif de notre tarif TTC vs marché
+Benchmark marché - prime TTC tiers+ 2024,470,L'Argus de l'Assurance 2024
+Benchmark marché - prime TTC tous risques 2024,630,L'Argus de l'Assurance 2024

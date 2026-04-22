@@ -1,0 +1,10 @@
+criterion,reference_level
+PowerGroup,e-f
+BrandGroup,French
+RegionGroup,Centre
+Gas,Regular
+DriverAgeClass,31-45
+CarAgeClass,>=12
+DensityClass,<=100
+ref_population_N,1019
+ref_population_Exposure,696.0

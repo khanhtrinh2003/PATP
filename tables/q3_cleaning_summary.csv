@@ -1,0 +1,3 @@
+step,n_freq
+initial,413169
+after Exposure<=1 & CarAge<=98,412705

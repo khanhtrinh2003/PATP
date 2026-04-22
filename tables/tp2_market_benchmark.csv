@@ -1,0 +1,4 @@
+segment,market_mean_premium_TTC_2024_EUR,market_mean_premium_TTC_2025_EUR,loading_cost_assumption,market_mean_implied_pure_2024,market_mean_implied_pure_2025
+Tiers simple (RC),340,361,0.35,251.85185185185185,267.4074074074074
+Tiers +,470,492,0.35,348.14814814814815,364.4444444444444
+Tous risques,630,669,0.35,466.66666666666663,495.55555555555554

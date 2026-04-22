@@ -1,0 +1,17 @@
+indicator,value
+Polices post-nettoyage,"412,705"
+Sinistres totaux,"16,162"
+Attritionnels,"16,081"
+Atypiques (CAT),81
+Seuil CAT q99.5%,"35,432 €"
+Part # atypiques,0.50 %
+Part € atypiques,31.32 %
+Surprime CAT annualisée,46.62 €
+Fréquence empirique annuelle (train),~0.0716
+Sévérité moyenne attritionnelle (train),"~1,432 €"
+Meilleur modèle fréquence (AIC),ZIP (plus bas AIC)
+Meilleur modèle sévérité (AIC),Lognormal (AIC non comparable direct)
+Recommandation trade-off,NegBin × Gamma
+Prime pure attri+CAT moyenne (rec.),155.58 €
+Prime TTC estimée (+35%),210.03 €
+Benchmark marché TTC RC 2024,340 €
